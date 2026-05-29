@@ -1,0 +1,5 @@
+# Python dependencies for SAHAY backend
+# Install: pip install -r requirements.txt
+# (run from backend/ or use: pip install -r requirements.txt from this folder)
+
+-r backend/requirements.txt
