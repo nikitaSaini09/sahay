@@ -129,20 +129,6 @@ Never commit `.env` or `sahay.db` — they are listed in `.gitignore`.
 | GET | `/api/chat/{child_id}/history` | Chat history |
 | POST | `/api/children/{id}/weeks/{week}/generate-report` | Local report template |
 
-## Push to GitHub
-
-From the `sahay` folder (this README’s directory):
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: SAHAY full-stack app"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/sahay.git
-git push -u origin main
-```
-
-Create the empty repository on GitHub first (no README if you already have one locally).
 
 ## License
 
